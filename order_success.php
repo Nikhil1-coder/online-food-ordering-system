@@ -1,0 +1,3 @@
+<?php $id=(int)($_GET['id']??0); ?>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Order Placed</title><link rel="stylesheet" href="assets/style.css"></head>
+<body><main class="container narrow success"><div class="success-icon">✓</div><h1>Order placed!</h1><p>Your order <strong>#<?= $id ?></strong> has been received.</p><a class="button" href="index.php">Back to Menu</a></main></body></html>
