@@ -1,52 +1,83 @@
-# Bigg Bite - Online Food Ordering System
+# 🍔 Bigg Bite - Online Food Ordering System
 
-A smaller, rebuilt version of my diploma project, created so the complete codebase is easy to understand and explain in interviews.
+A web-based food ordering system developed using HTML, CSS, PHP, and MySQL.
 
-## Features
-- Browse food menu
+The system allows customers to browse food items, add products to a cart, place orders, and allows an admin to manage and update order status.
+
+## 🚀 Features
+
+### Customer Features
+- Browse available food items
+- View food name, description, category and price
 - Add food items to cart
-- Checkout with customer details
-- Store orders in MySQL
-- Admin page to view orders
-- Admin can update order status
+- View cart and total amount
+- Enter customer and delivery details
+- Place food orders
 
-## Tech Stack
+### Admin Features
+- View incoming orders
+- View customer details
+- View order total
+- Update order status
+- Manage order progress
+
+## 🛠️ Technologies Used
+
 - HTML5
 - CSS3
 - PHP
 - MySQL
 - XAMPP / Apache
+- Git & GitHub
 
-## Project Flow
-Customer -> Menu -> Cart -> Checkout -> MySQL Orders
-                                      |
-                                      v
-                               Admin Dashboard
-                                      |
-                                      v
-                              Update Order Status
+## 🔄 Project Flow
 
-## How to Run
-1. Install XAMPP.
-2. Start Apache and MySQL.
-3. Copy this folder into `C:/xampp/htdocs/`.
-4. Open phpMyAdmin: `http://localhost/phpmyadmin`
-5. Import `database.sql`.
-6. Check `config.php` and confirm MySQL username/password.
-7. Open `http://localhost/Online-Food-Ordering-System/`
-8. Admin page: `http://localhost/Online-Food-Ordering-System/admin/`
+Customer  
+↓  
+Browse Menu  
+↓  
+Add Food to Cart  
+↓  
+Checkout  
+↓  
+Place Order  
+↓  
+MySQL Database  
+↓  
+Admin Dashboard  
+↓  
+Update Order Status
 
-## Important Note
-This is intentionally a simple interview-friendly project. It does not include online payment, user authentication, delivery tracking, or advanced security features.
+## 🗄️ Database
 
-## Resume Description
-**Online Food Ordering System | HTML, CSS, PHP, MySQL**
-Developed a web-based food ordering system that allows customers to browse menu items, add products to a cart, place orders, and store order details in MySQL. Implemented an admin dashboard to view orders and update order status.
+Database name:
 
-## Future Improvements
-- Customer login and registration
-- Admin authentication
-- Product CRUD
-- Online payment integration
-- Order tracking
-- Better validation and security
+`food_ordering`
+
+### Tables
+
+| Table | Purpose |
+|---|---|
+| `menu_items` | Stores available food items |
+| `orders` | Stores customer order details |
+| `order_items` | Stores items included in each order |
+
+## 📂 Project Structure
+
+```text
+Online-Food-Ordering-System/
+│
+├── admin/
+│   └── index.php
+│
+├── assets/
+│   └── style.css
+│
+├── add_to_cart.php
+├── cart.php
+├── checkout.php
+├── config.php
+├── database.sql
+├── index.php
+├── order_success.php
+└── README.md
