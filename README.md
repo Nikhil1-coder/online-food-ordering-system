@@ -81,3 +81,13 @@ Online-Food-Ordering-System/
 ├── index.php
 ├── order_success.php
 └── README.md
+
+## 📸 Screenshots
+
+### 🏠 Customer Menu
+
+![Customer Menu](screenshots/homepage.png)
+
+### 👨‍💼 Admin Dashboard
+
+![Admin Dashboard](screenshots/admin.png)
